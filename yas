@@ -311,43 +311,43 @@ local RayfieldLibrary = {
 		Default = {
 			TextColor = Color3.fromRGB(240, 240, 240),
 
-			Background = Color3.fromRGB(25, 25, 25),
-			Topbar = Color3.fromRGB(34, 34, 34),
-			Shadow = Color3.fromRGB(20, 20, 20),
+			Background = Color3.fromRGB(28, 18, 24),
+			Topbar = Color3.fromRGB(36, 22, 30),
+			Shadow = Color3.fromRGB(20, 12, 18),
 
-			NotificationBackground = Color3.fromRGB(20, 20, 20),
+			NotificationBackground = Color3.fromRGB(20, 12, 18),
 			NotificationActionsBackground = Color3.fromRGB(230, 230, 230),
 
-			TabBackground = Color3.fromRGB(80, 80, 80),
-			TabStroke = Color3.fromRGB(85, 85, 85),
-			TabBackgroundSelected = Color3.fromRGB(210, 210, 210),
+			TabBackground = Color3.fromRGB(55, 35, 45),
+			TabStroke = Color3.fromRGB(65, 40, 52),
+			TabBackgroundSelected = Color3.fromRGB(180, 90, 130),
 			TabTextColor = Color3.fromRGB(240, 240, 240),
-			SelectedTabTextColor = Color3.fromRGB(50, 50, 50),
+			SelectedTabTextColor = Color3.fromRGB(40, 25, 32),
 
-			ElementBackground = Color3.fromRGB(35, 35, 35),
-			ElementBackgroundHover = Color3.fromRGB(40, 40, 40),
-			SecondaryElementBackground = Color3.fromRGB(25, 25, 25),
-			ElementStroke = Color3.fromRGB(50, 50, 50),
-			SecondaryElementStroke = Color3.fromRGB(40, 40, 40),
+			ElementBackground = Color3.fromRGB(40, 26, 34),
+			ElementBackgroundHover = Color3.fromRGB(48, 30, 40),
+			SecondaryElementBackground = Color3.fromRGB(28, 18, 24),
+			ElementStroke = Color3.fromRGB(40, 25, 32),
+			SecondaryElementStroke = Color3.fromRGB(48, 30, 40),
 
-			SliderBackground = Color3.fromRGB(50, 138, 220),
-			SliderProgress = Color3.fromRGB(50, 138, 220),
-			SliderStroke = Color3.fromRGB(58, 163, 255),
+			SliderBackground = Color3.fromRGB(180, 70, 120),
+			SliderProgress = Color3.fromRGB(210, 90, 140),
+			SliderStroke = Color3.fromRGB(230, 110, 160),
 
-			ToggleBackground = Color3.fromRGB(30, 30, 30),
-			ToggleEnabled = Color3.fromRGB(0, 146, 214),
-			ToggleDisabled = Color3.fromRGB(100, 100, 100),
-			ToggleEnabledStroke = Color3.fromRGB(0, 170, 255),
-			ToggleDisabledStroke = Color3.fromRGB(125, 125, 125),
-			ToggleEnabledOuterStroke = Color3.fromRGB(100, 100, 100),
-			ToggleDisabledOuterStroke = Color3.fromRGB(65, 65, 65),
+			ToggleBackground = Color3.fromRGB(36, 22, 30),
+			ToggleEnabled = Color3.fromRGB(200, 80, 130),
+			ToggleDisabled = Color3.fromRGB(90, 55, 70),
+			ToggleEnabledStroke = Color3.fromRGB(220, 100, 150),
+			ToggleDisabledStroke = Color3.fromRGB(110, 65, 85),
+			ToggleEnabledOuterStroke = Color3.fromRGB(90, 55, 70),
+			ToggleDisabledOuterStroke = Color3.fromRGB(70, 40, 55),
 
-			DropdownSelected = Color3.fromRGB(40, 40, 40),
-			DropdownUnselected = Color3.fromRGB(30, 30, 30),
+			DropdownSelected = Color3.fromRGB(48, 30, 40),
+			DropdownUnselected = Color3.fromRGB(36, 22, 30),
 
-			InputBackground = Color3.fromRGB(30, 30, 30),
-			InputStroke = Color3.fromRGB(65, 65, 65),
-			PlaceholderColor = Color3.fromRGB(178, 178, 178)
+			InputBackground = Color3.fromRGB(36, 22, 30),
+			InputStroke = Color3.fromRGB(70, 40, 55),
+			PlaceholderColor = Color3.fromRGB(160, 120, 140)
 		},
 
 		Ocean = {
@@ -435,7 +435,7 @@ local RayfieldLibrary = {
 		},
 
 		Light = {
-			TextColor = Color3.fromRGB(40, 40, 40),
+			TextColor = Color3.fromRGB(48, 30, 40),
 
 			Background = Color3.fromRGB(245, 245, 245),
 			Topbar = Color3.fromRGB(230, 230, 230),
@@ -447,25 +447,25 @@ local RayfieldLibrary = {
 			TabBackground = Color3.fromRGB(235, 235, 235),
 			TabStroke = Color3.fromRGB(215, 215, 215),
 			TabBackgroundSelected = Color3.fromRGB(255, 255, 255),
-			TabTextColor = Color3.fromRGB(80, 80, 80),
+			TabTextColor = Color3.fromRGB(55, 35, 45),
 			SelectedTabTextColor = Color3.fromRGB(0, 0, 0),
 
 			ElementBackground = Color3.fromRGB(240, 240, 240),
 			ElementBackgroundHover = Color3.fromRGB(225, 225, 225),
 			SecondaryElementBackground = Color3.fromRGB(235, 235, 235),
-			ElementStroke = Color3.fromRGB(210, 210, 210),
-			SecondaryElementStroke = Color3.fromRGB(210, 210, 210),
+			ElementStroke = Color3.fromRGB(180, 90, 130),
+			SecondaryElementStroke = Color3.fromRGB(180, 90, 130),
 
 			SliderBackground = Color3.fromRGB(150, 180, 220),
 			SliderProgress = Color3.fromRGB(100, 150, 200), 
 			SliderStroke = Color3.fromRGB(120, 170, 220),
 
 			ToggleBackground = Color3.fromRGB(220, 220, 220),
-			ToggleEnabled = Color3.fromRGB(0, 146, 214),
+			ToggleEnabled = Color3.fromRGB(200, 80, 130),
 			ToggleDisabled = Color3.fromRGB(150, 150, 150),
-			ToggleEnabledStroke = Color3.fromRGB(0, 170, 255),
+			ToggleEnabledStroke = Color3.fromRGB(220, 100, 150),
 			ToggleDisabledStroke = Color3.fromRGB(170, 170, 170),
-			ToggleEnabledOuterStroke = Color3.fromRGB(100, 100, 100),
+			ToggleEnabledOuterStroke = Color3.fromRGB(90, 55, 70),
 			ToggleDisabledOuterStroke = Color3.fromRGB(180, 180, 180),
 
 			DropdownSelected = Color3.fromRGB(230, 230, 230),
@@ -878,9 +878,6 @@ end
 
 local Main = Rayfield.Main
 local MPrompt = Rayfield:FindFirstChild('Prompt')
-if MPrompt then
-    MPrompt.BackgroundColor3 = Color3.fromRGB(36, 22, 30)
-end
 local Topbar = Main.Topbar
 local Elements = Main.Elements
 local LoadingFrame = Main.LoadingFrame
@@ -894,8 +891,6 @@ local dragOffsetMobile = 150
 
 Rayfield.DisplayOrder = 100
 LoadingFrame.Version.Text = Release
-LoadingFrame.BackgroundColor3 = Color3.fromRGB(28, 18, 24)
-if LoadingFrame:FindFirstChild("Background") then LoadingFrame.Background.BackgroundColor3 = Color3.fromRGB(28, 18, 24) end
 
 -- Thanks to Latte Softworks for the Lucide integration for Roblox
 local Icons = useStudio and require(script.Parent.icons) or loadWithTimeout('https://raw.githubusercontent.com/SiriusSoftwareLtd/Rayfield/refs/heads/main/icons.lua')
@@ -938,7 +933,7 @@ local function ChangeTheme(Theme)
 	Main.Search.Input.PlaceholderColor3 = SelectedTheme.TextColor
 	Main.Search.UIStroke.Color = SelectedTheme.SecondaryElementStroke
 
-	if Main:FindFirstChild('Notice') then
+	if false and Main:FindFirstChild('Notice') then  -- disabled
 		Main.Notice.BackgroundColor3 = SelectedTheme.Background
 	end
 
@@ -1707,7 +1702,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 	Main.Size = UDim2.new(0, 420, 0, 100)
 	Main.Visible = true
 	Main.BackgroundTransparency = 1
-	if Main:FindFirstChild('Notice') then Main.Notice:Destroy() end
+	if false and Main:FindFirstChild('Notice') then  -- disabled Main.Notice.Visible = false; Main.Notice.BackgroundTransparency = 1; Main.Notice.Size = UDim2.new(0,0,0,0) end
 	Main.Shadow.Image.ImageTransparency = 1
 
 	LoadingFrame.Title.TextTransparency = 1
@@ -4064,7 +4059,7 @@ if CEnabled and Main:FindFirstChild('Notice') then
 	Main.Notice.Title.TextTransparency = 1
 	Main.Notice.Size = UDim2.new(0, 0, 0, 0)
 	Main.Notice.Position = UDim2.new(0.5, 0, 0, -100)
-	-- Notice disabled
+	Main.Notice.Visible = false
 
 
 	TweenService:Create(Main.Notice, TweenInfo.new(0.5, Enum.EasingStyle.Exponential, Enum.EasingDirection.InOut), {Size = UDim2.new(0, 280, 0, 35), Position = UDim2.new(0.5, 0, 0, -50), BackgroundTransparency = 0.5}):Play()
@@ -4082,7 +4077,7 @@ task.delay(4, function()
 		TweenService:Create(Main.Notice.Title, TweenInfo.new(0.3, Enum.EasingStyle.Exponential), {TextTransparency = 1}):Play()
 
 		task.wait(0.5)
-		-- Notice disabled
+		Main.Notice.Visible = false
 	end
 end)
 
