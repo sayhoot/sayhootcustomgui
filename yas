@@ -878,6 +878,9 @@ end
 
 local Main = Rayfield.Main
 local MPrompt = Rayfield:FindFirstChild('Prompt')
+if MPrompt then
+    MPrompt.BackgroundColor3 = Color3.fromRGB(36, 22, 30)
+end
 local Topbar = Main.Topbar
 local Elements = Main.Elements
 local LoadingFrame = Main.LoadingFrame
@@ -891,6 +894,8 @@ local dragOffsetMobile = 150
 
 Rayfield.DisplayOrder = 100
 LoadingFrame.Version.Text = Release
+LoadingFrame.BackgroundColor3 = Color3.fromRGB(28, 18, 24)
+if LoadingFrame:FindFirstChild("Background") then LoadingFrame.Background.BackgroundColor3 = Color3.fromRGB(28, 18, 24) end
 
 -- Thanks to Latte Softworks for the Lucide integration for Roblox
 local Icons = useStudio and require(script.Parent.icons) or loadWithTimeout('https://raw.githubusercontent.com/SiriusSoftwareLtd/Rayfield/refs/heads/main/icons.lua')
@@ -1702,7 +1707,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 	Main.Size = UDim2.new(0, 420, 0, 100)
 	Main.Visible = true
 	Main.BackgroundTransparency = 1
-	if Main:FindFirstChild('Notice') then Main.Notice.Visible = false; Main.Notice.BackgroundTransparency = 1; Main.Notice.Size = UDim2.new(0,0,0,0) end
+	if Main:FindFirstChild('Notice') then Main.Notice:Destroy() end
 	Main.Shadow.Image.ImageTransparency = 1
 
 	LoadingFrame.Title.TextTransparency = 1
@@ -4059,7 +4064,7 @@ if CEnabled and Main:FindFirstChild('Notice') then
 	Main.Notice.Title.TextTransparency = 1
 	Main.Notice.Size = UDim2.new(0, 0, 0, 0)
 	Main.Notice.Position = UDim2.new(0.5, 0, 0, -100)
-	Main.Notice.Visible = false
+	-- Notice disabled
 
 
 	TweenService:Create(Main.Notice, TweenInfo.new(0.5, Enum.EasingStyle.Exponential, Enum.EasingDirection.InOut), {Size = UDim2.new(0, 280, 0, 35), Position = UDim2.new(0.5, 0, 0, -50), BackgroundTransparency = 0.5}):Play()
@@ -4077,7 +4082,7 @@ task.delay(4, function()
 		TweenService:Create(Main.Notice.Title, TweenInfo.new(0.3, Enum.EasingStyle.Exponential), {TextTransparency = 1}):Play()
 
 		task.wait(0.5)
-		Main.Notice.Visible = false
+		-- Notice disabled
 	end
 end)
 
