@@ -2131,6 +2131,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 			local ButtonValue = {}
 
 			local Button = Elements.Template.Button:Clone()
+			Button.BackgroundColor3 = SelectedTheme.ElementBackground
 			Button.Name = ButtonSettings.Name
 			Button.Title.Text = ButtonSettings.Name
 			Button.Visible = true
@@ -2613,6 +2614,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 		-- Input
 		function Tab:CreateInput(InputSettings)
 			local Input = Elements.Template.Input:Clone()
+			Input.BackgroundColor3 = SelectedTheme.ElementBackground
 			Input.Name = InputSettings.Name
 			Input.Title.Text = InputSettings.Name
 			Input.Visible = true
@@ -2703,6 +2705,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 		-- Dropdown
 		function Tab:CreateDropdown(DropdownSettings)
 			local Dropdown = Elements.Template.Dropdown:Clone()
+			Dropdown.BackgroundColor3 = SelectedTheme.ElementBackground
 			if string.find(DropdownSettings.Name,"closed") then
 				Dropdown.Name = "Dropdown"
 			else
@@ -3179,6 +3182,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 			local ToggleValue = {}
 
 			local Toggle = Elements.Template.Toggle:Clone()
+			Toggle.BackgroundColor3 = SelectedTheme.ElementBackground
 			Toggle.Name = ToggleSettings.Name
 			Toggle.Title.Text = ToggleSettings.Name
 			Toggle.Visible = true
@@ -3349,6 +3353,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 		function Tab:CreateSlider(SliderSettings)
 			local SLDragging = false
 			local Slider = Elements.Template.Slider:Clone()
+			Slider.BackgroundColor3 = SelectedTheme.ElementBackground
 			Slider.Name = SliderSettings.Name
 			Slider.Title.Text = SliderSettings.Name
 			Slider.Visible = true
