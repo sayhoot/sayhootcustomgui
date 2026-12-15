@@ -933,7 +933,7 @@ local function ChangeTheme(Theme)
 	Main.Search.Input.PlaceholderColor3 = SelectedTheme.TextColor
 	Main.Search.UIStroke.Color = SelectedTheme.SecondaryElementStroke
 
-	if false and Main:FindFirstChild('Notice') then  -- disabled
+	if Main:FindFirstChild('Notice') then
 		Main.Notice.BackgroundColor3 = SelectedTheme.Background
 	end
 
@@ -1702,7 +1702,7 @@ function RayfieldLibrary:CreateWindow(Settings)
 	Main.Size = UDim2.new(0, 420, 0, 100)
 	Main.Visible = true
 	Main.BackgroundTransparency = 1
-	if false and Main:FindFirstChild('Notice') then  -- disabled Main.Notice.Visible = false; Main.Notice.BackgroundTransparency = 1; Main.Notice.Size = UDim2.new(0,0,0,0) end
+	if Main:FindFirstChild('Notice') then Main.Notice.Visible = false; Main.Notice.BackgroundTransparency = 1; Main.Notice.Size = UDim2.new(0,0,0,0) end
 	Main.Shadow.Image.ImageTransparency = 1
 
 	LoadingFrame.Title.TextTransparency = 1
