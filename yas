@@ -311,43 +311,43 @@ local RayfieldLibrary = {
 		Default = {
 			TextColor = Color3.fromRGB(240, 240, 240),
 
-			Background = Color3.fromRGB(28, 18, 24),
-			Topbar = Color3.fromRGB(36, 22, 30),
-			Shadow = Color3.fromRGB(20, 12, 18),
+			Background = Color3.fromRGB(25, 25, 25),
+			Topbar = Color3.fromRGB(34, 34, 34),
+			Shadow = Color3.fromRGB(20, 20, 20),
 
-			NotificationBackground = Color3.fromRGB(20, 12, 18),
+			NotificationBackground = Color3.fromRGB(20, 20, 20),
 			NotificationActionsBackground = Color3.fromRGB(230, 230, 230),
 
-			TabBackground = Color3.fromRGB(55, 35, 45),
-			TabStroke = Color3.fromRGB(65, 40, 52),
-			TabBackgroundSelected = Color3.fromRGB(180, 90, 130),
+			TabBackground = Color3.fromRGB(80, 80, 80),
+			TabStroke = Color3.fromRGB(85, 85, 85),
+			TabBackgroundSelected = Color3.fromRGB(210, 210, 210),
 			TabTextColor = Color3.fromRGB(240, 240, 240),
-			SelectedTabTextColor = Color3.fromRGB(40, 25, 32),
+			SelectedTabTextColor = Color3.fromRGB(50, 50, 50),
 
-			ElementBackground = Color3.fromRGB(40, 26, 34),
-			ElementBackgroundHover = Color3.fromRGB(48, 30, 40),
-			SecondaryElementBackground = Color3.fromRGB(28, 18, 24),
-			ElementStroke = Color3.fromRGB(40, 25, 32),
-			SecondaryElementStroke = Color3.fromRGB(48, 30, 40),
+			ElementBackground = Color3.fromRGB(35, 35, 35),
+			ElementBackgroundHover = Color3.fromRGB(40, 40, 40),
+			SecondaryElementBackground = Color3.fromRGB(25, 25, 25),
+			ElementStroke = Color3.fromRGB(50, 50, 50),
+			SecondaryElementStroke = Color3.fromRGB(40, 40, 40),
 
-			SliderBackground = Color3.fromRGB(180, 70, 120),
-			SliderProgress = Color3.fromRGB(210, 90, 140),
-			SliderStroke = Color3.fromRGB(230, 110, 160),
+			SliderBackground = Color3.fromRGB(50, 138, 220),
+			SliderProgress = Color3.fromRGB(50, 138, 220),
+			SliderStroke = Color3.fromRGB(58, 163, 255),
 
-			ToggleBackground = Color3.fromRGB(36, 22, 30),
-			ToggleEnabled = Color3.fromRGB(200, 80, 130),
-			ToggleDisabled = Color3.fromRGB(90, 55, 70),
-			ToggleEnabledStroke = Color3.fromRGB(220, 100, 150),
-			ToggleDisabledStroke = Color3.fromRGB(110, 65, 85),
-			ToggleEnabledOuterStroke = Color3.fromRGB(90, 55, 70),
-			ToggleDisabledOuterStroke = Color3.fromRGB(70, 40, 55),
+			ToggleBackground = Color3.fromRGB(30, 30, 30),
+			ToggleEnabled = Color3.fromRGB(0, 146, 214),
+			ToggleDisabled = Color3.fromRGB(100, 100, 100),
+			ToggleEnabledStroke = Color3.fromRGB(0, 170, 255),
+			ToggleDisabledStroke = Color3.fromRGB(125, 125, 125),
+			ToggleEnabledOuterStroke = Color3.fromRGB(100, 100, 100),
+			ToggleDisabledOuterStroke = Color3.fromRGB(65, 65, 65),
 
-			DropdownSelected = Color3.fromRGB(48, 30, 40),
-			DropdownUnselected = Color3.fromRGB(36, 22, 30),
+			DropdownSelected = Color3.fromRGB(40, 40, 40),
+			DropdownUnselected = Color3.fromRGB(30, 30, 30),
 
-			InputBackground = Color3.fromRGB(36, 22, 30),
-			InputStroke = Color3.fromRGB(70, 40, 55),
-			PlaceholderColor = Color3.fromRGB(160, 120, 140)
+			InputBackground = Color3.fromRGB(30, 30, 30),
+			InputStroke = Color3.fromRGB(65, 65, 65),
+			PlaceholderColor = Color3.fromRGB(178, 178, 178)
 		},
 
 		Ocean = {
@@ -435,7 +435,7 @@ local RayfieldLibrary = {
 		},
 
 		Light = {
-			TextColor = Color3.fromRGB(48, 30, 40),
+			TextColor = Color3.fromRGB(40, 40, 40),
 
 			Background = Color3.fromRGB(245, 245, 245),
 			Topbar = Color3.fromRGB(230, 230, 230),
@@ -447,25 +447,25 @@ local RayfieldLibrary = {
 			TabBackground = Color3.fromRGB(235, 235, 235),
 			TabStroke = Color3.fromRGB(215, 215, 215),
 			TabBackgroundSelected = Color3.fromRGB(255, 255, 255),
-			TabTextColor = Color3.fromRGB(55, 35, 45),
+			TabTextColor = Color3.fromRGB(80, 80, 80),
 			SelectedTabTextColor = Color3.fromRGB(0, 0, 0),
 
 			ElementBackground = Color3.fromRGB(240, 240, 240),
 			ElementBackgroundHover = Color3.fromRGB(225, 225, 225),
 			SecondaryElementBackground = Color3.fromRGB(235, 235, 235),
-			ElementStroke = Color3.fromRGB(180, 90, 130),
-			SecondaryElementStroke = Color3.fromRGB(180, 90, 130),
+			ElementStroke = Color3.fromRGB(210, 210, 210),
+			SecondaryElementStroke = Color3.fromRGB(210, 210, 210),
 
 			SliderBackground = Color3.fromRGB(150, 180, 220),
 			SliderProgress = Color3.fromRGB(100, 150, 200), 
 			SliderStroke = Color3.fromRGB(120, 170, 220),
 
 			ToggleBackground = Color3.fromRGB(220, 220, 220),
-			ToggleEnabled = Color3.fromRGB(200, 80, 130),
+			ToggleEnabled = Color3.fromRGB(0, 146, 214),
 			ToggleDisabled = Color3.fromRGB(150, 150, 150),
-			ToggleEnabledStroke = Color3.fromRGB(220, 100, 150),
+			ToggleEnabledStroke = Color3.fromRGB(0, 170, 255),
 			ToggleDisabledStroke = Color3.fromRGB(170, 170, 170),
-			ToggleEnabledOuterStroke = Color3.fromRGB(90, 55, 70),
+			ToggleEnabledOuterStroke = Color3.fromRGB(100, 100, 100),
 			ToggleDisabledOuterStroke = Color3.fromRGB(180, 180, 180),
 
 			DropdownSelected = Color3.fromRGB(230, 230, 230),
@@ -1702,11 +1702,10 @@ function RayfieldLibrary:CreateWindow(Settings)
 	Main.Size = UDim2.new(0, 420, 0, 100)
 	Main.Visible = true
 	Main.BackgroundTransparency = 1
-	if Main:FindFirstChild('Notice') then Main.Notice.Visible = false; Main.Notice.BackgroundTransparency = 1; Main.Notice.Size = UDim2.new(0,0,0,0) end
+	if Main:FindFirstChild('Notice') then Main.Notice.Visible = false end
 	Main.Shadow.Image.ImageTransparency = 1
 
 	LoadingFrame.Title.TextTransparency = 1
-    if LoadingFrame then LoadingFrame.BackgroundColor3 = Color3.fromRGB(28, 18, 24) end
 	LoadingFrame.Subtitle.TextTransparency = 1
 
 	if Settings.ShowText then
@@ -2131,7 +2130,6 @@ function RayfieldLibrary:CreateWindow(Settings)
 			local ButtonValue = {}
 
 			local Button = Elements.Template.Button:Clone()
-			Button.BackgroundColor3 = SelectedTheme.ElementBackground
 			Button.Name = ButtonSettings.Name
 			Button.Title.Text = ButtonSettings.Name
 			Button.Visible = true
@@ -2614,7 +2612,6 @@ function RayfieldLibrary:CreateWindow(Settings)
 		-- Input
 		function Tab:CreateInput(InputSettings)
 			local Input = Elements.Template.Input:Clone()
-			Input.BackgroundColor3 = SelectedTheme.ElementBackground
 			Input.Name = InputSettings.Name
 			Input.Title.Text = InputSettings.Name
 			Input.Visible = true
@@ -2705,7 +2702,6 @@ function RayfieldLibrary:CreateWindow(Settings)
 		-- Dropdown
 		function Tab:CreateDropdown(DropdownSettings)
 			local Dropdown = Elements.Template.Dropdown:Clone()
-			Dropdown.BackgroundColor3 = SelectedTheme.ElementBackground
 			if string.find(DropdownSettings.Name,"closed") then
 				Dropdown.Name = "Dropdown"
 			else
@@ -3182,7 +3178,6 @@ function RayfieldLibrary:CreateWindow(Settings)
 			local ToggleValue = {}
 
 			local Toggle = Elements.Template.Toggle:Clone()
-			Toggle.BackgroundColor3 = SelectedTheme.ElementBackground
 			Toggle.Name = ToggleSettings.Name
 			Toggle.Title.Text = ToggleSettings.Name
 			Toggle.Visible = true
@@ -3353,7 +3348,6 @@ function RayfieldLibrary:CreateWindow(Settings)
 		function Tab:CreateSlider(SliderSettings)
 			local SLDragging = false
 			local Slider = Elements.Template.Slider:Clone()
-			Slider.BackgroundColor3 = SelectedTheme.ElementBackground
 			Slider.Name = SliderSettings.Name
 			Slider.Title.Text = SliderSettings.Name
 			Slider.Visible = true
@@ -4064,7 +4058,7 @@ if CEnabled and Main:FindFirstChild('Notice') then
 	Main.Notice.Title.TextTransparency = 1
 	Main.Notice.Size = UDim2.new(0, 0, 0, 0)
 	Main.Notice.Position = UDim2.new(0.5, 0, 0, -100)
-	Main.Notice.Visible = false
+	Main.Notice.Visible = true
 
 
 	TweenService:Create(Main.Notice, TweenInfo.new(0.5, Enum.EasingStyle.Exponential, Enum.EasingDirection.InOut), {Size = UDim2.new(0, 280, 0, 35), Position = UDim2.new(0.5, 0, 0, -50), BackgroundTransparency = 0.5}):Play()
